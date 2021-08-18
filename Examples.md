@@ -12,3 +12,5 @@
 * [A 3 - BAB A3](https://k1wiosm.github.io/checkautopista2/?id=2925465&lat=49.9000&lon=9.3882&z=17) (EU, destination:symbol)
 
 * [A 13 - Autoestrada do Pinhal Interior](https://k1wiosm.github.io/checkautopista2/?id=7301315&lat=40.0429&lon=-8.4691&z=11) (EU, highway​=​toll_gantry)
+
+* [I 65 (AL northbound)](https://k1wiosm.github.io/checkautopista2/?id=132290&lat=34.2039&lon=-86.8781&z=17) (US, destination:symbol, maxspeed:advisory)
